@@ -1,0 +1,18 @@
+7) Tips extra y mejoras futuras
+
+Asegúrate de manejar errores de forma adecuada (por ejemplo, si la escritura en archivo falla).
+
+Puedes agregar validaciones más robustas (tipo de datos, campos únicos como code, etc.).
+
+Podrías separar aún más lógica (por ejemplo servicios, controladores).
+
+Si el JSON crece mucho, considera usar una base de datos real. Pero para esta entrega la persistencia vía archivos JSON está perfectamente dentro de los requisitos. 
+LogRocket Blog
+
+Puedes usar nodemon para desarrollo (npm install --save-dev nodemon) y un script "dev": "nodemon server.js" para que reinicie automáticamente al guardar.
+
+Podrías documentar tus endpoints con Postman o con un README.
+
+Tip de performance: al leer y escribir archivos asegurarte de que no haya “race conditions” si muchos requests llegan al mismo tiempo (para esta etapa quizá no crítico, pero buen punto para escalar).
+
+Filtro de estado: en productos, si status = false quizá no mostrar al GET “todos” («listar todos los productos de la base de datos» podría incluir o no los que tienen status false según tu lógica).
